@@ -33,7 +33,7 @@ python3 -m http.server 8000
 
 ## どこで動いているか
 
-公開 URL はファイルにありません。`.nojekyll` とパス接頭辞 `/ads-graduation-app/` から、GitHub Pages のプロジェクトサイトとして出している（推測）。
+GitHub Pages で公開している（main のルートから）。URL は https://fredemantha0109.github.io/ads-graduation-app/ 。
 
 ワークフローファイルは置いていない。定期実行の定義はファイルから見つからない。
 
